@@ -930,7 +930,7 @@ $("thm").onclick=()=>setPal(curPal=="neon"?(lastPal||"sakura"):"neon");
 $("hrs").innerHTML=`Mon–Sat · 5–11 am and 5–10 pm<br>Sunday · closed`;
 const telHref="tel:+"+CFG.phone;
 ["telL","hCall","nCall","mobCall"].forEach(i=>{if($(i))$(i).href=telHref});
-const wa="https://wa.me/"+CFG.phone+"?text="+encodeURIComponent("Hi SS Fitness Center and Gym, I want to know about membership and free trial.");
+const wa="https://wa.me/"+CFG.phone+"?text="+encodeURIComponent("Hi SS Fitness Center and Gym, I want to know about membership.");
 ["waL","waF","nWa","mobWa"].forEach(i=>{if($(i))$(i).href=wa});
 $("yr").textContent=new Date().getFullYear();
 
